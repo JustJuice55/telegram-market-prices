@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use this data, please cite it as below."
+title: "tgden Telegram Market Prices Index"
+type: dataset
+authors:
+  - name: "tgden"
+    website: "https://tgden.com"
+repository-code: "https://github.com/JustJuice55/telegram-market-prices"
+url: "https://tgden.com/en/market/prices"
+license: CC-BY-4.0
+keywords:
+  - telegram
+  - market prices
+  - real estate
+  - expat cost of living
+  - open data
+abstract: "Daily median and average prices for apartments, villas, motorbikes, cars, services, and jobs extracted from public Telegram classifieds chats across UAE, Thailand, Vietnam, Turkey, USA, and Russia."
