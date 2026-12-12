@@ -4,19 +4,19 @@
     "ae": {
       "categories": {
         "accessories::sale": {
-          "avg": 3186,
-          "median": 1750,
-          "n": 16
+          "avg": 3051,
+          "median": 1500,
+          "n": 17
         },
         "apartment::rent": {
-          "avg": 79103,
-          "median": 15999,
-          "n": 191
+          "avg": 81259,
+          "median": 15750,
+          "n": 196
         },
         "apartment::sale": {
-          "avg": 3850810,
-          "median": 2265000,
-          "n": 288
+          "avg": 3854179,
+          "median": 2300000,
+          "n": 292
         },
         "apartments::sale": {
           "avg": 2371880,
@@ -24,14 +24,14 @@
           "n": 21
         },
         "appliance::sale": {
-          "avg": 618,
+          "avg": 645,
           "median": 500,
-          "n": 20
+          "n": 19
         },
         "appliances::sale": {
-          "avg": 568,
-          "median": 300,
-          "n": 29
+          "avg": 573,
+          "median": 375,
+          "n": 30
         },
         "baby::sale": {
           "avg": 708,
@@ -39,14 +39,14 @@
           "n": 21
         },
         "bag::sale": {
-          "avg": 1391,
-          "median": 1000,
-          "n": 13
+          "avg": 1498,
+          "median": 1150,
+          "n": 12
         },
         "beauty::job": {
-          "avg": 8096,
+          "avg": 8059,
           "median": 7000,
-          "n": 28
+          "n": 29
         },
         "beauty::sale": {
           "avg": 701,
@@ -69,9 +69,9 @@
           "n": 12
         },
         "car::sale": {
-          "avg": 464263,
+          "avg": 454114,
           "median": 55000,
-          "n": 141
+          "n": 145
         },
         "chef::job": {
           "avg": 4071,
@@ -79,29 +79,29 @@
           "n": 14
         },
         "clothing::sale": {
-          "avg": 532,
+          "avg": 524,
           "median": 250,
-          "n": 36
+          "n": 37
         },
         "commercial::sale": {
-          "avg": 9670000,
-          "median": 3525000,
-          "n": 10
+          "avg": 9609091,
+          "median": 3800000,
+          "n": 11
         },
         "condo::rent": {
-          "avg": 120788,
-          "median": 15499,
-          "n": 557
+          "avg": 113452,
+          "median": 15000,
+          "n": 524
         },
         "condo::sale": {
-          "avg": 4074051,
+          "avg": 4006521,
           "median": 2300000,
-          "n": 1082
+          "n": 1072
         },
         "decor::sale": {
-          "avg": 650,
-          "median": 225,
-          "n": 10
+          "avg": 695,
+          "median": 200,
+          "n": 9
         },
         "delivery::job": {
           "avg": 17250,
@@ -109,17 +109,17 @@
           "n": 8
         },
         "driver::job": {
-          "avg": 15769,
-          "median": 9350,
-          "n": 16
+          "avg": 15576,
+          "median": 8700,
+          "n": 17
         },
         "electronics::sale": {
-          "avg": 1299,
-          "median": 950,
+          "avg": 1469,
+          "median": 1050,
           "n": 34
         },
         "event::event": {
-          "avg": 404,
+          "avg": 399,
           "median": 260,
           "n": 29
         },
@@ -129,14 +129,14 @@
           "n": 8
         },
         "furniture::sale": {
-          "avg": 1013,
+          "avg": 994,
           "median": 450,
-          "n": 157
+          "n": 160
         },
         "goods::sale": {
-          "avg": 814,
+          "avg": 786,
           "median": 150,
-          "n": 27
+          "n": 28
         },
         "jewelry::sale": {
           "avg": 15857,
@@ -144,14 +144,14 @@
           "n": 9
         },
         "job::job": {
-          "avg": 9470,
+          "avg": 9528,
           "median": 6000,
-          "n": 44
+          "n": 43
         },
         "labor::job": {
-          "avg": 5889,
-          "median": 5000,
-          "n": 18
+          "avg": 6000,
+          "median": 4750,
+          "n": 16
         },
         "land::sale": {
           "avg": 16737984,
@@ -159,9 +159,9 @@
           "n": 17
         },
         "nanny::job": {
-          "avg": 2610,
-          "median": 90,
-          "n": 10
+          "avg": 2509,
+          "median": 100,
+          "n": 11
         },
         "office::rent": {
           "avg": 414090,
@@ -173,10 +173,15 @@
           "median": 4900000,
           "n": 12
         },
+        "perfume::sale": {
+          "avg": 441,
+          "median": 400,
+          "n": 11
+        },
         "phone::sale": {
-          "avg": 2743,
-          "median": 2950,
-          "n": 14
+          "avg": 2633,
+          "median": 2900,
+          "n": 15
         },
         "retail::job": {
           "avg": 4811,
@@ -184,23 +189,23 @@
           "n": 9
         },
         "room::rent": {
-          "avg": 3664,
+          "avg": 3701,
           "median": 4000,
-          "n": 103
+          "n": 101
         },
         "scooter::sale": {
-          "avg": 1630,
-          "median": 1250,
-          "n": 10
+          "avg": 1656,
+          "median": 1100,
+          "n": 9
         },
         "shoes::sale": {
-          "avg": 615,
+          "avg": 595,
           "median": 495,
-          "n": 24
+          "n": 28
         },
         "smartphone::sale": {
-          "avg": 3369,
-          "median": 3500,
+          "avg": 3175,
+          "median": 3350,
           "n": 8
         },
         "stroller::sale": {
@@ -209,8 +214,8 @@
           "n": 10
         },
         "studio::rent": {
-          "avg": 19808,
-          "median": 6900,
+          "avg": 18905,
+          "median": 6899,
           "n": 179
         },
         "studio::sale": {
@@ -224,29 +229,29 @@
           "n": 15
         },
         "townhouse::rent": {
-          "avg": 450909,
-          "median": 180000,
-          "n": 11
+          "avg": 403077,
+          "median": 150000,
+          "n": 13
         },
         "townhouse::sale": {
-          "avg": 4204750,
+          "avg": 4187415,
           "median": 3500000,
-          "n": 100
+          "n": 94
         },
         "villa::rent": {
-          "avg": 3396451,
-          "median": 950000,
-          "n": 29
+          "avg": 3428467,
+          "median": 775000,
+          "n": 28
         },
         "villa::sale": {
-          "avg": 12145712,
+          "avg": 12076483,
           "median": 8000000,
-          "n": 257
+          "n": 271
         }
       },
       "currency": "AED",
-      "median": 128500,
-      "n_priced": 4145
+      "median": 128750,
+      "n_priced": 4146
     },
     "ru": {
       "categories": {
@@ -256,14 +261,14 @@
           "n": 28
         },
         "actor::job": {
-          "avg": 6886,
+          "avg": 6941,
           "median": 5000,
-          "n": 35
+          "n": 34
         },
         "admin::job": {
-          "avg": 35983,
-          "median": 41600,
-          "n": 15
+          "avg": 34197,
+          "median": 40800,
+          "n": 16
         },
         "agriculture::job": {
           "avg": 7233,
@@ -281,19 +286,19 @@
           "n": 23
         },
         "appliance::sale": {
-          "avg": 9470,
-          "median": 7500,
-          "n": 23
+          "avg": 10533,
+          "median": 8750,
+          "n": 24
         },
         "appliances::sale": {
-          "avg": 8972,
-          "median": 5200,
-          "n": 57
+          "avg": 9007,
+          "median": 5000,
+          "n": 55
         },
         "art::sale": {
-          "avg": 2490,
+          "avg": 2571,
           "median": 350,
-          "n": 31
+          "n": 30
         },
         "art::service": {
           "avg": 303,
@@ -301,44 +306,39 @@
           "n": 26
         },
         "assembly::job": {
-          "avg": 5175,
-          "median": 5500,
-          "n": 10
+          "avg": 5159,
+          "median": 5000,
+          "n": 11
         },
         "assembly::service": {
-          "avg": 4940,
+          "avg": 4895,
           "median": 5000,
-          "n": 20
+          "n": 21
         },
         "assistant::job": {
-          "avg": 6183,
+          "avg": 5984,
           "median": 4300,
-          "n": 36
-        },
-        "atv::sale": {
-          "avg": 543125,
-          "median": 395000,
-          "n": 8
+          "n": 32
         },
         "audio::sale": {
-          "avg": 9331,
+          "avg": 9025,
           "median": 7500,
-          "n": 13
+          "n": 12
         },
         "auto-parts::sale": {
-          "avg": 45745,
-          "median": 8000,
-          "n": 29
+          "avg": 47911,
+          "median": 7000,
+          "n": 27
         },
         "auto::job": {
-          "avg": 32400,
+          "avg": 34107,
           "median": 6800,
-          "n": 16
+          "n": 15
         },
         "auto::sale": {
-          "avg": 1617336,
+          "avg": 1641231,
           "median": 67000,
-          "n": 239
+          "n": 233
         },
         "auto::service": {
           "avg": 230280,
@@ -346,9 +346,9 @@
           "n": 10
         },
         "auto_parts::sale": {
-          "avg": 9800,
+          "avg": 10500,
           "median": 7000,
-          "n": 10
+          "n": 9
         },
         "autoparts::sale": {
           "avg": 10156,
@@ -356,9 +356,9 @@
           "n": 9
         },
         "baby::sale": {
-          "avg": 4099,
+          "avg": 4052,
           "median": 1500,
-          "n": 67
+          "n": 68
         },
         "bag::sale": {
           "avg": 2174,
@@ -366,14 +366,14 @@
           "n": 8
         },
         "baker::job": {
-          "avg": 49691,
-          "median": 29400,
+          "avg": 55891,
+          "median": 53850,
           "n": 8
         },
         "bakery::job": {
-          "avg": 19039,
-          "median": 5250,
-          "n": 22
+          "avg": 18490,
+          "median": 5500,
+          "n": 23
         },
         "barista::job": {
           "avg": 11758,
@@ -391,9 +391,9 @@
           "n": 24
         },
         "beauty::service": {
-          "avg": 2033,
+          "avg": 2045,
           "median": 1700,
-          "n": 87
+          "n": 86
         },
         "bicycle::sale": {
           "avg": 62500,
@@ -401,14 +401,19 @@
           "n": 11
         },
         "books::sale": {
-          "avg": 2208,
+          "avg": 2245,
           "median": 500,
-          "n": 23
+          "n": 22
         },
         "business::sale": {
-          "avg": 111653571,
-          "median": 7750000,
-          "n": 42
+          "avg": 107657955,
+          "median": 9500000,
+          "n": 44
+        },
+        "cafe::job": {
+          "avg": 5762,
+          "median": 6450,
+          "n": 8
         },
         "canteen::job": {
           "avg": 13412,
@@ -421,19 +426,19 @@
           "n": 20
         },
         "car::sale": {
-          "avg": 750828,
-          "median": 285000,
-          "n": 769
+          "avg": 747926,
+          "median": 287000,
+          "n": 767
         },
         "caregiver::job": {
-          "avg": 43814,
-          "median": 24800,
-          "n": 44
+          "avg": 45626,
+          "median": 35000,
+          "n": 42
         },
         "carwash::job": {
-          "avg": 7621,
+          "avg": 7844,
           "median": 7500,
-          "n": 67
+          "n": 63
         },
         "casting::job": {
           "avg": 6572,
@@ -441,34 +446,34 @@
           "n": 18
         },
         "chef::job": {
-          "avg": 38645,
+          "avg": 39692,
           "median": 5500,
-          "n": 327
+          "n": 321
         },
         "cleaner::job": {
-          "avg": 27786,
+          "avg": 31392,
           "median": 5500,
-          "n": 37
+          "n": 32
         },
         "cleaning::job": {
-          "avg": 9856,
+          "avg": 9973,
           "median": 5200,
-          "n": 691
+          "n": 671
         },
         "cleaning::service": {
-          "avg": 5899,
+          "avg": 5888,
           "median": 5000,
-          "n": 359
+          "n": 346
         },
         "clothes::sale": {
-          "avg": 2860,
+          "avg": 2912,
           "median": 1500,
-          "n": 92
+          "n": 95
         },
         "clothing::sale": {
-          "avg": 4528,
+          "avg": 4541,
           "median": 2000,
-          "n": 359
+          "n": 357
         },
         "commercial::rent": {
           "avg": 1508018,
@@ -476,44 +481,44 @@
           "n": 39
         },
         "commercial::sale": {
-          "avg": 222110108,
-          "median": 60000000,
-          "n": 143
+          "avg": 219294865,
+          "median": 56000000,
+          "n": 145
         },
         "condo::rent": {
-          "avg": 568209,
+          "avg": 565162,
           "median": 30000,
-          "n": 520
+          "n": 523
         },
         "condo::sale": {
-          "avg": 12125875,
-          "median": 6400000,
+          "avg": 12061641,
+          "median": 6375000,
           "n": 456
         },
         "console::sale": {
-          "avg": 42216,
+          "avg": 41737,
           "median": 38000,
-          "n": 25
+          "n": 27
         },
         "construction::job": {
-          "avg": 1410026,
+          "avg": 1443212,
           "median": 5500,
-          "n": 712
+          "n": 697
         },
         "construction::sale": {
-          "avg": 13256,
-          "median": 1800,
-          "n": 19
+          "avg": 14451,
+          "median": 1500,
+          "n": 17
         },
         "construction::service": {
-          "avg": 8740,
-          "median": 6100,
-          "n": 44
+          "avg": 8646,
+          "median": 6000,
+          "n": 45
         },
         "cosmetics::sale": {
-          "avg": 146915,
-          "median": 1375,
-          "n": 42
+          "avg": 131299,
+          "median": 1200,
+          "n": 47
         },
         "cosplay::sale": {
           "avg": 7885,
@@ -521,34 +526,34 @@
           "n": 13
         },
         "courier::job": {
-          "avg": 34532,
-          "median": 5500,
-          "n": 120
+          "avg": 36243,
+          "median": 5659,
+          "n": 110
         },
         "decor::job": {
-          "avg": 5315,
-          "median": 5500,
-          "n": 27
+          "avg": 5304,
+          "median": 5350,
+          "n": 28
         },
         "decor::sale": {
-          "avg": 3734,
-          "median": 2100,
-          "n": 60
+          "avg": 3775,
+          "median": 2200,
+          "n": 61
         },
         "delivery::job": {
-          "avg": 24831,
+          "avg": 25213,
           "median": 6000,
-          "n": 377
+          "n": 386
         },
         "delivery::service": {
-          "avg": 9932,
+          "avg": 9436,
           "median": 6000,
-          "n": 76
+          "n": 74
         },
         "design::job": {
-          "avg": 11645,
-          "median": 5000,
-          "n": 11
+          "avg": 11300,
+          "median": 5250,
+          "n": 12
         },
         "design::service": {
           "avg": 6042,
@@ -556,9 +561,9 @@
           "n": 23
         },
         "developer::job": {
-          "avg": 153964,
+          "avg": 159360,
           "median": 180000,
-          "n": 11
+          "n": 10
         },
         "disassembly::service": {
           "avg": 3500,
@@ -571,27 +576,27 @@
           "n": 11
         },
         "driver::job": {
-          "avg": 53052,
-          "median": 9550,
-          "n": 484
+          "avg": 52309,
+          "median": 9200,
+          "n": 462
         },
         "driving::job": {
-          "avg": 101104,
-          "median": 60000,
-          "n": 15
+          "avg": 107611,
+          "median": 90000,
+          "n": 14
         },
         "education::service": {
-          "avg": 12779,
-          "median": 1650,
+          "avg": 12529,
+          "median": 1495,
           "n": 10
         },
         "electrician::job": {
-          "avg": 144994,
-          "median": 114500,
-          "n": 9
+          "avg": 151244,
+          "median": 146250,
+          "n": 8
         },
         "electronics::sale": {
-          "avg": 26087,
+          "avg": 26039,
           "median": 8000,
           "n": 211
         },
@@ -601,14 +606,14 @@
           "n": 15
         },
         "engineering::job": {
-          "avg": 120346,
-          "median": 113000,
-          "n": 27
+          "avg": 120359,
+          "median": 108656,
+          "n": 26
         },
         "equipment::sale": {
-          "avg": 80738,
-          "median": 27500,
-          "n": 30
+          "avg": 78779,
+          "median": 25000,
+          "n": 31
         },
         "event-staff::job": {
           "avg": 8000,
@@ -621,14 +626,14 @@
           "n": 32
         },
         "event::job": {
-          "avg": 6505,
-          "median": 5900,
-          "n": 149
+          "avg": 6665,
+          "median": 6000,
+          "n": 153
         },
         "event::sale": {
-          "avg": 4227,
-          "median": 3100,
-          "n": 11
+          "avg": 4420,
+          "median": 3300,
+          "n": 10
         },
         "event::service": {
           "avg": 5283,
@@ -636,24 +641,24 @@
           "n": 12
         },
         "event_staff::job": {
-          "avg": 6081,
+          "avg": 6209,
           "median": 6500,
-          "n": 16
+          "n": 11
         },
         "events::job": {
-          "avg": 10047,
+          "avg": 10208,
           "median": 6500,
           "n": 59
         },
         "factory::job": {
-          "avg": 47213,
-          "median": 4500,
-          "n": 23
+          "avg": 51268,
+          "median": 5000,
+          "n": 25
         },
         "farm::job": {
-          "avg": 43100,
+          "avg": 53083,
           "median": 5600,
-          "n": 15
+          "n": 12
         },
         "finance::job": {
           "avg": 91742,
@@ -671,9 +676,9 @@
           "n": 11
         },
         "fitness::sale": {
-          "avg": 10690,
-          "median": 5750,
-          "n": 10
+          "avg": 9100,
+          "median": 4000,
+          "n": 9
         },
         "florist::job": {
           "avg": 4733,
@@ -681,39 +686,39 @@
           "n": 9
         },
         "flowers::sale": {
-          "avg": 3590,
-          "median": 134,
-          "n": 30
+          "avg": 7050,
+          "median": 250,
+          "n": 15
         },
         "food::job": {
-          "avg": 22185,
+          "avg": 33130,
           "median": 6000,
-          "n": 33
+          "n": 36
         },
         "food::sale": {
-          "avg": 1772,
-          "median": 750,
+          "avg": 1778,
+          "median": 800,
           "n": 133
         },
         "fuel::sale": {
-          "avg": 11820,
+          "avg": 12797,
           "median": 120,
-          "n": 26
+          "n": 24
         },
         "furniture::sale": {
-          "avg": 13651,
+          "avg": 13646,
           "median": 6000,
           "n": 218
         },
         "furniture::service": {
-          "avg": 6259,
+          "avg": 5645,
           "median": 5000,
-          "n": 46
+          "n": 44
         },
         "furniture_assembly::service": {
-          "avg": 4625,
+          "avg": 4650,
           "median": 4500,
-          "n": 12
+          "n": 10
         },
         "garage::sale": {
           "avg": 1020333,
@@ -721,9 +726,9 @@
           "n": 15
         },
         "garden::job": {
-          "avg": 11300,
-          "median": 12250,
-          "n": 10
+          "avg": 10636,
+          "median": 6500,
+          "n": 11
         },
         "garden::sale": {
           "avg": 11943,
@@ -731,34 +736,34 @@
           "n": 15
         },
         "garden::service": {
-          "avg": 5750,
+          "avg": 6062,
           "median": 4500,
-          "n": 10
+          "n": 8
         },
         "gardener::job": {
-          "avg": 4345,
+          "avg": 4275,
           "median": 3500,
-          "n": 11
+          "n": 8
         },
         "gardening::job": {
-          "avg": 5354,
+          "avg": 5478,
           "median": 5300,
-          "n": 36
+          "n": 34
         },
         "gardening::service": {
-          "avg": 6029,
+          "avg": 6074,
           "median": 4500,
-          "n": 35
+          "n": 34
         },
         "general::job": {
-          "avg": 6113,
+          "avg": 5999,
           "median": 5000,
-          "n": 126
+          "n": 127
         },
         "general_labor::job": {
-          "avg": 5500,
-          "median": 6000,
-          "n": 9
+          "avg": 5312,
+          "median": 5500,
+          "n": 8
         },
         "gifts::sale": {
           "avg": 1535,
@@ -766,9 +771,9 @@
           "n": 9
         },
         "goods::sale": {
-          "avg": 1509989,
+          "avg": 1532787,
           "median": 2150,
-          "n": 134
+          "n": 132
         },
         "hair::sale": {
           "avg": 14797,
@@ -781,14 +786,14 @@
           "n": 12
         },
         "handyman::job": {
-          "avg": 5882,
+          "avg": 5862,
           "median": 5500,
           "n": 128
         },
         "handyman::service": {
           "avg": 5325,
           "median": 5000,
-          "n": 250
+          "n": 236
         },
         "hardware::sale": {
           "avg": 23731,
@@ -796,14 +801,14 @@
           "n": 13
         },
         "health::sale": {
-          "avg": 2803,
-          "median": 1950,
-          "n": 40
+          "avg": 2736,
+          "median": 1800,
+          "n": 41
         },
         "help::job": {
-          "avg": 4700,
+          "avg": 4615,
           "median": 4500,
-          "n": 15
+          "n": 13
         },
         "help::service": {
           "avg": 5684,
@@ -811,14 +816,14 @@
           "n": 19
         },
         "helper::job": {
-          "avg": 5258,
+          "avg": 5668,
           "median": 4000,
-          "n": 78
+          "n": 76
         },
         "home::sale": {
-          "avg": 3326,
+          "avg": 3269,
           "median": 2500,
-          "n": 34
+          "n": 36
         },
         "horse::sale": {
           "avg": 971708,
@@ -836,14 +841,14 @@
           "n": 15
         },
         "house::sale": {
-          "avg": 53390557,
-          "median": 7650000,
-          "n": 112
+          "avg": 53018074,
+          "median": 7700000,
+          "n": 113
         },
         "household::job": {
-          "avg": 33673,
-          "median": 4500,
-          "n": 11
+          "avg": 66457,
+          "median": 4900,
+          "n": 14
         },
         "household::service": {
           "avg": 4125,
@@ -856,14 +861,14 @@
           "n": 10
         },
         "it::job": {
-          "avg": 105055,
+          "avg": 101720,
           "median": 70000,
-          "n": 29
+          "n": 30
         },
         "it::service": {
-          "avg": 5461,
+          "avg": 5521,
           "median": 5000,
-          "n": 34
+          "n": 33
         },
         "jewelry::sale": {
           "avg": 9543,
@@ -871,34 +876,29 @@
           "n": 25
         },
         "job::job": {
-          "avg": 32456,
+          "avg": 32533,
           "median": 5500,
-          "n": 2439
-        },
-        "jobs::job": {
-          "avg": 36362,
-          "median": 6200,
-          "n": 8
+          "n": 2391
         },
         "kids::sale": {
-          "avg": 3199,
+          "avg": 3149,
           "median": 1500,
-          "n": 55
+          "n": 58
         },
         "kitchen::job": {
-          "avg": 74950,
+          "avg": 74947,
           "median": 5500,
           "n": 81
         },
         "labor::job": {
-          "avg": 7226,
+          "avg": 7267,
           "median": 5000,
-          "n": 1857
+          "n": 1802
         },
         "labor::service": {
-          "avg": 5200,
+          "avg": 5176,
           "median": 4500,
-          "n": 221
+          "n": 215
         },
         "laborer::job": {
           "avg": 12136,
@@ -906,9 +906,9 @@
           "n": 14
         },
         "land::sale": {
-          "avg": 154480163,
-          "median": 4200000,
-          "n": 86
+          "avg": 156278753,
+          "median": 4400000,
+          "n": 85
         },
         "laptop::sale": {
           "avg": 40545,
@@ -931,19 +931,19 @@
           "n": 15
         },
         "loader::job": {
-          "avg": 4860,
+          "avg": 4420,
           "median": 4800,
-          "n": 199
+          "n": 161
         },
         "loaders::job": {
-          "avg": 4410,
+          "avg": 4393,
           "median": 5000,
-          "n": 74
+          "n": 76
         },
         "logistics::job": {
-          "avg": 1163185,
+          "avg": 1228055,
           "median": 4800,
-          "n": 132
+          "n": 125
         },
         "logistics::service": {
           "avg": 12871,
@@ -951,14 +951,14 @@
           "n": 21
         },
         "maintenance::job": {
-          "avg": 21730,
+          "avg": 20909,
           "median": 5500,
-          "n": 20
+          "n": 21
         },
         "management::job": {
-          "avg": 110871,
+          "avg": 109551,
           "median": 104500,
-          "n": 25
+          "n": 27
         },
         "manager::job": {
           "avg": 126502,
@@ -971,9 +971,9 @@
           "n": 9
         },
         "manufacturing::job": {
-          "avg": 118168,
-          "median": 5000,
-          "n": 35
+          "avg": 110541,
+          "median": 5400,
+          "n": 41
         },
         "marketing::job": {
           "avg": 19196,
@@ -996,9 +996,9 @@
           "n": 12
         },
         "mechanic::job": {
-          "avg": 65278,
-          "median": 76000,
-          "n": 16
+          "avg": 52425,
+          "median": 56278,
+          "n": 17
         },
         "media::job": {
           "avg": 60195,
@@ -1006,29 +1006,24 @@
           "n": 21
         },
         "medical::job": {
-          "avg": 99486,
-          "median": 60000,
-          "n": 25
+          "avg": 120133,
+          "median": 107376,
+          "n": 20
         },
         "medical::sale": {
-          "avg": 72405,
-          "median": 4600,
-          "n": 32
+          "avg": 74418,
+          "median": 4500,
+          "n": 31
         },
         "medicine::job": {
-          "avg": 152765,
-          "median": 50000,
-          "n": 17
+          "avg": 162062,
+          "median": 100000,
+          "n": 16
         },
         "merch::sale": {
           "avg": 550,
           "median": 200,
           "n": 12
-        },
-        "merchandiser::job": {
-          "avg": 19725,
-          "median": 6200,
-          "n": 8
         },
         "metal::sale": {
           "avg": 34600,
@@ -1036,9 +1031,9 @@
           "n": 13
         },
         "military::job": {
-          "avg": 2960521,
+          "avg": 2988100,
           "median": 3000000,
-          "n": 48
+          "n": 50
         },
         "mining::sale": {
           "avg": 94769,
@@ -1046,9 +1041,9 @@
           "n": 13
         },
         "model::job": {
-          "avg": 12050,
+          "avg": 12347,
           "median": 7000,
-          "n": 18
+          "n": 17
         },
         "moto::sale": {
           "avg": 105080,
@@ -1061,34 +1056,44 @@
           "n": 36
         },
         "mover::job": {
-          "avg": 5301,
+          "avg": 5358,
           "median": 5500,
-          "n": 60
+          "n": 59
         },
         "mover::service": {
-          "avg": 5371,
+          "avg": 5308,
           "median": 4500,
-          "n": 14
+          "n": 12
         },
         "movers::job": {
-          "avg": 3912,
-          "median": 4000,
+          "avg": 4038,
+          "median": 4250,
           "n": 12
         },
         "moving::job": {
-          "avg": 5106,
-          "median": 4900,
-          "n": 179
+          "avg": 5100,
+          "median": 4700,
+          "n": 178
         },
         "moving::service": {
           "avg": 4998,
           "median": 5000,
-          "n": 111
+          "n": 109
+        },
+        "nanny::job": {
+          "avg": 82944,
+          "median": 120000,
+          "n": 9
+        },
+        "odd-jobs::job": {
+          "avg": 4271,
+          "median": 5000,
+          "n": 8
         },
         "office::job": {
-          "avg": 38275,
-          "median": 10700,
-          "n": 14
+          "avg": 36090,
+          "median": 6400,
+          "n": 15
         },
         "office::rent": {
           "avg": 90299,
@@ -1096,9 +1101,9 @@
           "n": 17
         },
         "other::job": {
-          "avg": 7212,
+          "avg": 8465,
           "median": 5000,
-          "n": 197
+          "n": 210
         },
         "other::sale": {
           "avg": 137529888,
@@ -1106,34 +1111,34 @@
           "n": 8
         },
         "other::service": {
-          "avg": 4314,
-          "median": 4500,
-          "n": 43
+          "avg": 4286,
+          "median": 4250,
+          "n": 42
         },
         "packer::job": {
-          "avg": 14465,
-          "median": 5900,
-          "n": 10
+          "avg": 31350,
+          "median": 7000,
+          "n": 9
         },
         "packing::job": {
-          "avg": 16223,
-          "median": 4950,
-          "n": 22
+          "avg": 14765,
+          "median": 5200,
+          "n": 26
         },
         "parking::rent": {
-          "avg": 17574,
+          "avg": 17460,
           "median": 18000,
-          "n": 27
+          "n": 25
         },
         "pc::sale": {
-          "avg": 26260,
-          "median": 21000,
-          "n": 34
+          "avg": 25738,
+          "median": 20000,
+          "n": 35
         },
         "perfume::sale": {
-          "avg": 5328,
-          "median": 2850,
-          "n": 22
+          "avg": 5129,
+          "median": 2700,
+          "n": 21
         },
         "pet::sale": {
           "avg": 10325,
@@ -1141,24 +1146,24 @@
           "n": 8
         },
         "pets::job": {
-          "avg": 6526,
-          "median": 4800,
-          "n": 38
+          "avg": 6705,
+          "median": 5300,
+          "n": 40
         },
         "pets::sale": {
-          "avg": 10310,
-          "median": 4000,
-          "n": 33
+          "avg": 10538,
+          "median": 5000,
+          "n": 32
         },
         "pets::service": {
-          "avg": 8955,
+          "avg": 9575,
           "median": 10000,
-          "n": 22
+          "n": 20
         },
         "phone::sale": {
-          "avg": 29555,
-          "median": 22250,
-          "n": 156
+          "avg": 29639,
+          "median": 21500,
+          "n": 152
         },
         "photography::job": {
           "avg": 53908,
@@ -1171,9 +1176,9 @@
           "n": 9
         },
         "plants::sale": {
-          "avg": 903,
+          "avg": 881,
           "median": 550,
-          "n": 44
+          "n": 43
         },
         "plates::sale": {
           "avg": 193125,
@@ -1186,49 +1191,49 @@
           "n": 11
         },
         "plumbing::service": {
-          "avg": 4517,
+          "avg": 4446,
           "median": 4500,
-          "n": 29
+          "n": 28
         },
         "production::job": {
-          "avg": 8840,
-          "median": 5500,
-          "n": 38
+          "avg": 13126,
+          "median": 5800,
+          "n": 43
         },
         "promo::job": {
-          "avg": 3740,
-          "median": 3400,
-          "n": 25
+          "avg": 3750,
+          "median": 3450,
+          "n": 26
         },
         "promoter::job": {
-          "avg": 2993,
+          "avg": 2932,
           "median": 3500,
-          "n": 47
+          "n": 45
         },
         "renovation::job": {
-          "avg": 12678,
-          "median": 5500,
-          "n": 58
+          "avg": 13737,
+          "median": 5250,
+          "n": 50
         },
         "renovation::service": {
-          "avg": 6298,
+          "avg": 6317,
           "median": 5000,
-          "n": 61
+          "n": 59
         },
         "repair::job": {
-          "avg": 8848,
+          "avg": 8832,
           "median": 5500,
-          "n": 111
+          "n": 114
         },
         "repair::service": {
-          "avg": 5031,
+          "avg": 5018,
           "median": 4500,
-          "n": 322
+          "n": 323
         },
         "restaurant::job": {
-          "avg": 17542,
-          "median": 4550,
-          "n": 192
+          "avg": 17467,
+          "median": 4500,
+          "n": 190
         },
         "restoran::job": {
           "avg": 11633,
@@ -1236,14 +1241,14 @@
           "n": 9
         },
         "retail::job": {
-          "avg": 19716,
-          "median": 5900,
-          "n": 487
+          "avg": 19865,
+          "median": 6000,
+          "n": 496
         },
         "room::rent": {
-          "avg": 18087,
+          "avg": 18225,
           "median": 15000,
-          "n": 45
+          "n": 44
         },
         "sale::sale": {
           "avg": 221968,
@@ -1251,9 +1256,9 @@
           "n": 32
         },
         "sales::job": {
-          "avg": 33423,
-          "median": 7300,
-          "n": 94
+          "avg": 34778,
+          "median": 8000,
+          "n": 90
         },
         "scooter::sale": {
           "avg": 39217,
@@ -1266,39 +1271,39 @@
           "n": 22
         },
         "security::job": {
-          "avg": 137080,
+          "avg": 141075,
           "median": 5400,
-          "n": 68
+          "n": 66
         },
         "service::job": {
-          "avg": 5892,
-          "median": 5000,
+          "avg": 5878,
+          "median": 4800,
           "n": 95
         },
         "service::service": {
-          "avg": 10476,
+          "avg": 10584,
           "median": 5000,
-          "n": 524
+          "n": 514
         },
         "services::job": {
-          "avg": 4865,
+          "avg": 4893,
           "median": 4000,
-          "n": 26
+          "n": 28
         },
         "services::service": {
-          "avg": 3709,
+          "avg": 3630,
           "median": 4500,
-          "n": 11
+          "n": 10
         },
         "shoes::sale": {
-          "avg": 4181,
-          "median": 1969,
-          "n": 113
+          "avg": 3923,
+          "median": 1800,
+          "n": 111
         },
         "smartphone::sale": {
-          "avg": 51047,
-          "median": 32000,
-          "n": 93
+          "avg": 49280,
+          "median": 30995,
+          "n": 98
         },
         "sneakers::sale": {
           "avg": 12643,
@@ -1306,19 +1311,19 @@
           "n": 9
         },
         "sport::sale": {
-          "avg": 26596,
+          "avg": 26128,
           "median": 3000,
-          "n": 57
+          "n": 58
         },
         "staff::job": {
-          "avg": 4870,
-          "median": 5050,
-          "n": 20
+          "avg": 11781,
+          "median": 5500,
+          "n": 21
         },
         "storage::rent": {
-          "avg": 7235,
+          "avg": 7326,
           "median": 6000,
-          "n": 20
+          "n": 19
         },
         "stroller::sale": {
           "avg": 14464,
@@ -1326,9 +1331,9 @@
           "n": 11
         },
         "studio::rent": {
-          "avg": 24323,
+          "avg": 22733,
           "median": 25000,
-          "n": 22
+          "n": 24
         },
         "survey::job": {
           "avg": 2112,
@@ -1336,24 +1341,24 @@
           "n": 8
         },
         "tires::sale": {
-          "avg": 10663,
-          "median": 9000,
-          "n": 45
+          "avg": 10826,
+          "median": 9450,
+          "n": 44
         },
         "tobacco::sale": {
-          "avg": 176,
+          "avg": 194,
           "median": 165,
-          "n": 9
+          "n": 8
         },
         "tools::sale": {
-          "avg": 19162,
-          "median": 10100,
+          "avg": 18022,
+          "median": 8750,
           "n": 32
         },
         "toys::sale": {
-          "avg": 3431,
-          "median": 1500,
-          "n": 29
+          "avg": 3411,
+          "median": 1350,
+          "n": 28
         },
         "transport::job": {
           "avg": 66689,
@@ -1361,9 +1366,9 @@
           "n": 13
         },
         "transport::service": {
-          "avg": 10202,
-          "median": 8000,
-          "n": 43
+          "avg": 9967,
+          "median": 7000,
+          "n": 42
         },
         "truck::sale": {
           "avg": 7850833,
@@ -1381,24 +1386,24 @@
           "n": 23
         },
         "vape::sale": {
-          "avg": 1613,
+          "avg": 1599,
           "median": 1500,
-          "n": 985
+          "n": 992
         },
         "villa::sale": {
-          "avg": 107613810,
-          "median": 55000000,
-          "n": 21
+          "avg": 107694500,
+          "median": 50750000,
+          "n": 20
         },
         "waiter::job": {
-          "avg": 10333,
+          "avg": 10758,
           "median": 4000,
-          "n": 47
+          "n": 45
         },
         "warehouse::job": {
-          "avg": 17511,
+          "avg": 18402,
           "median": 5100,
-          "n": 514
+          "n": 517
         },
         "warehouse::rent": {
           "avg": 1248950,
@@ -1411,51 +1416,51 @@
           "n": 13
         },
         "worker::job": {
-          "avg": 7852,
+          "avg": 8162,
           "median": 3500,
-          "n": 22
+          "n": 20
         }
       },
       "currency": "RUB",
       "median": 5500,
-      "n_priced": 22234
+      "n_priced": 21927
     },
     "th": {
       "categories": {
         "appliance::sale": {
-          "avg": 3752,
+          "avg": 3878,
           "median": 1945,
-          "n": 18
+          "n": 16
         },
         "appliances::sale": {
-          "avg": 3540,
-          "median": 1900,
-          "n": 31
+          "avg": 3448,
+          "median": 1895,
+          "n": 34
         },
         "baby::sale": {
-          "avg": 1787,
+          "avg": 1785,
           "median": 1000,
-          "n": 30
+          "n": 33
         },
         "beauty::service": {
-          "avg": 6126,
-          "median": 2000,
-          "n": 9
+          "avg": 5584,
+          "median": 1500,
+          "n": 10
         },
         "books::sale": {
-          "avg": 308,
+          "avg": 307,
           "median": 200,
-          "n": 21
+          "n": 22
         },
         "car::rent": {
-          "avg": 8510,
-          "median": 2200,
-          "n": 83
+          "avg": 8547,
+          "median": 2100,
+          "n": 84
         },
         "car::sale": {
-          "avg": 332134,
+          "avg": 334860,
           "median": 300000,
-          "n": 61
+          "n": 63
         },
         "clothes::sale": {
           "avg": 1005,
@@ -1463,19 +1468,19 @@
           "n": 16
         },
         "clothing::sale": {
-          "avg": 1306,
-          "median": 440,
-          "n": 21
+          "avg": 1288,
+          "median": 445,
+          "n": 22
         },
         "condo::rent": {
-          "avg": 52237,
-          "median": 29000,
-          "n": 399
+          "avg": 52635,
+          "median": 30000,
+          "n": 407
         },
         "condo::sale": {
-          "avg": 4791022,
+          "avg": 4889522,
           "median": 3900000,
-          "n": 100
+          "n": 103
         },
         "driver::job": {
           "avg": 58445,
@@ -1483,14 +1488,14 @@
           "n": 11
         },
         "electronics::sale": {
-          "avg": 8945,
+          "avg": 9182,
           "median": 4500,
-          "n": 115
+          "n": 118
         },
         "event::event": {
-          "avg": 2184,
-          "median": 1100,
-          "n": 40
+          "avg": 2235,
+          "median": 1200,
+          "n": 39
         },
         "food::sale": {
           "avg": 505,
@@ -1498,14 +1503,14 @@
           "n": 23
         },
         "furniture::sale": {
-          "avg": 4012,
+          "avg": 4030,
           "median": 2000,
-          "n": 68
+          "n": 69
         },
         "goods::sale": {
-          "avg": 741,
+          "avg": 1007,
           "median": 400,
-          "n": 50
+          "n": 52
         },
         "home::sale": {
           "avg": 642,
@@ -1513,9 +1518,9 @@
           "n": 8
         },
         "house::rent": {
-          "avg": 31134,
+          "avg": 31410,
           "median": 25000,
-          "n": 55
+          "n": 57
         },
         "job::job": {
           "avg": 34043,
@@ -1558,13 +1563,13 @@
           "n": 9
         },
         "scooter::rent": {
-          "avg": 4769,
-          "median": 1900,
-          "n": 58
+          "avg": 4728,
+          "median": 2000,
+          "n": 59
         },
         "scooter::sale": {
-          "avg": 60768,
-          "median": 38500,
+          "avg": 58458,
+          "median": 38000,
           "n": 58
         },
         "shoes::sale": {
@@ -1578,14 +1583,14 @@
           "n": 14
         },
         "tour::event": {
-          "avg": 6426,
+          "avg": 6131,
           "median": 2800,
-          "n": 29
+          "n": 27
         },
         "tour::service": {
-          "avg": 3715,
+          "avg": 3701,
           "median": 2600,
-          "n": 36
+          "n": 37
         },
         "tours::event": {
           "avg": 2450,
@@ -1603,9 +1608,9 @@
           "n": 8
         },
         "villa::rent": {
-          "avg": 166042,
+          "avg": 157890,
           "median": 70000,
-          "n": 236
+          "n": 234
         },
         "villa::sale": {
           "avg": 43876667,
@@ -1613,14 +1618,14 @@
           "n": 9
         },
         "visa::service": {
-          "avg": 12448,
+          "avg": 12840,
           "median": 5500,
-          "n": 20
+          "n": 22
         }
       },
       "currency": "THB",
-      "median": 10500,
-      "n_priced": 2183
+      "median": 11000,
+      "n_priced": 2206
     },
     "tr": {
       "categories": {
@@ -1640,9 +1645,9 @@
           "n": 44
         },
         "appliances::sale": {
-          "avg": 7183,
+          "avg": 7508,
           "median": 4000,
-          "n": 63
+          "n": 61
         },
         "auto::sale": {
           "avg": 50400,
@@ -1650,9 +1655,9 @@
           "n": 10
         },
         "baby::sale": {
-          "avg": 28490,
-          "median": 1500,
-          "n": 47
+          "avg": 28272,
+          "median": 1550,
+          "n": 48
         },
         "beauty::sale": {
           "avg": 32202,
@@ -1660,19 +1665,19 @@
           "n": 14
         },
         "beauty::service": {
-          "avg": 2718,
-          "median": 800,
-          "n": 11
+          "avg": 2840,
+          "median": 750,
+          "n": 10
         },
         "bicycle::sale": {
-          "avg": 4906,
-          "median": 4500,
-          "n": 16
+          "avg": 5755,
+          "median": 5150,
+          "n": 18
         },
         "books::sale": {
-          "avg": 782,
-          "median": 375,
-          "n": 20
+          "avg": 767,
+          "median": 450,
+          "n": 23
         },
         "car::sale": {
           "avg": 939286,
@@ -1680,34 +1685,34 @@
           "n": 14
         },
         "clothes::sale": {
-          "avg": 1176,
+          "avg": 1134,
           "median": 1000,
-          "n": 20
+          "n": 21
         },
         "clothing::sale": {
-          "avg": 50165,
-          "median": 1975,
-          "n": 92
+          "avg": 42432,
+          "median": 1950,
+          "n": 87
         },
         "condo::rent": {
-          "avg": 37855,
+          "avg": 37738,
           "median": 35000,
-          "n": 144
+          "n": 148
         },
         "condo::sale": {
-          "avg": 6760000,
-          "median": 4050000,
-          "n": 31
+          "avg": 6817500,
+          "median": 4525000,
+          "n": 32
         },
         "decor::sale": {
-          "avg": 3522,
-          "median": 900,
-          "n": 16
+          "avg": 3690,
+          "median": 800,
+          "n": 15
         },
         "electronics::sale": {
-          "avg": 13791,
+          "avg": 13850,
           "median": 6000,
-          "n": 97
+          "n": 107
         },
         "food::sale": {
           "avg": 926,
@@ -1715,19 +1720,24 @@
           "n": 21
         },
         "furniture::sale": {
-          "avg": 5983,
+          "avg": 6066,
           "median": 4000,
-          "n": 174
+          "n": 170
         },
         "goods::sale": {
-          "avg": 2296,
-          "median": 800,
-          "n": 45
+          "avg": 2362,
+          "median": 900,
+          "n": 46
+        },
+        "health::sale": {
+          "avg": 1842,
+          "median": 2250,
+          "n": 8
         },
         "home::sale": {
-          "avg": 759,
-          "median": 550,
-          "n": 17
+          "avg": 811,
+          "median": 650,
+          "n": 18
         },
         "job::job": {
           "avg": 15063,
@@ -1735,9 +1745,9 @@
           "n": 19
         },
         "kids::sale": {
-          "avg": 2326,
-          "median": 1200,
-          "n": 17
+          "avg": 1874,
+          "median": 1000,
+          "n": 27
         },
         "kitchenware::sale": {
           "avg": 1298,
@@ -1750,9 +1760,9 @@
           "n": 8
         },
         "laptop::sale": {
-          "avg": 25879,
-          "median": 16000,
-          "n": 14
+          "avg": 28917,
+          "median": 18750,
+          "n": 12
         },
         "perfume::sale": {
           "avg": 3968,
@@ -1760,51 +1770,51 @@
           "n": 11
         },
         "phone::sale": {
-          "avg": 14536,
-          "median": 11500,
-          "n": 14
+          "avg": 13733,
+          "median": 11000,
+          "n": 15
         },
         "room::rent": {
-          "avg": 14842,
+          "avg": 15633,
           "median": 15000,
-          "n": 31
+          "n": 30
         },
         "scooter::sale": {
-          "avg": 34179,
-          "median": 16000,
-          "n": 34
+          "avg": 33639,
+          "median": 10000,
+          "n": 33
         },
         "shoes::sale": {
-          "avg": 1600,
-          "median": 1400,
+          "avg": 1560,
+          "median": 1250,
           "n": 50
         },
         "sport::sale": {
-          "avg": 2435,
-          "median": 1500,
-          "n": 11
+          "avg": 2529,
+          "median": 1750,
+          "n": 10
         },
         "toys::sale": {
-          "avg": 667,
-          "median": 650,
-          "n": 12
+          "avg": 575,
+          "median": 550,
+          "n": 14
         }
       },
       "currency": "TRY",
       "median": 4000,
-      "n_priced": 1441
+      "n_priced": 1468
     },
     "us": {
       "categories": {
         "apartment::rent": {
           "avg": 2157,
           "median": 2000,
-          "n": 55
+          "n": 54
         },
         "auto::sale": {
-          "avg": 24425,
-          "median": 21496,
-          "n": 77
+          "avg": 26642,
+          "median": 21900,
+          "n": 89
         },
         "beauty::job": {
           "avg": 6371,
@@ -1812,34 +1822,34 @@
           "n": 9
         },
         "beauty::service": {
-          "avg": 85,
+          "avg": 82,
           "median": 50,
-          "n": 21
+          "n": 20
         },
         "car::rent": {
-          "avg": 1192,
-          "median": 845,
+          "avg": 1196,
+          "median": 870,
           "n": 54
         },
         "car::sale": {
-          "avg": 23791,
+          "avg": 24037,
           "median": 19000,
-          "n": 512
+          "n": 523
         },
         "cleaning::job": {
-          "avg": 1510,
+          "avg": 1439,
           "median": 40,
-          "n": 20
+          "n": 21
         },
         "clothing::sale": {
-          "avg": 109,
-          "median": 51,
-          "n": 11
+          "avg": 110,
+          "median": 54,
+          "n": 12
         },
         "condo::rent": {
-          "avg": 2114,
+          "avg": 2121,
           "median": 2000,
-          "n": 224
+          "n": 231
         },
         "condo::sale": {
           "avg": 435915,
@@ -1847,19 +1857,19 @@
           "n": 13
         },
         "construction::job": {
-          "avg": 17328,
-          "median": 300,
-          "n": 29
+          "avg": 17964,
+          "median": 275,
+          "n": 28
         },
         "delivery::job": {
-          "avg": 9191,
-          "median": 8500,
-          "n": 11
+          "avg": 8427,
+          "median": 8200,
+          "n": 12
         },
         "driver::job": {
-          "avg": 12558,
-          "median": 1000,
-          "n": 77
+          "avg": 11984,
+          "median": 950,
+          "n": 83
         },
         "electronics::sale": {
           "avg": 467,
@@ -1872,34 +1882,34 @@
           "n": 8
         },
         "furniture::sale": {
-          "avg": 198,
+          "avg": 186,
           "median": 100,
-          "n": 21
+          "n": 23
         },
         "goods::sale": {
-          "avg": 90,
-          "median": 40,
-          "n": 10
-        },
-        "handyman::job": {
-          "avg": 1922,
-          "median": 1100,
-          "n": 10
-        },
-        "house::rent": {
-          "avg": 2572,
-          "median": 2800,
+          "avg": 96,
+          "median": 50,
           "n": 11
         },
+        "handyman::job": {
+          "avg": 2146,
+          "median": 1100,
+          "n": 12
+        },
+        "house::rent": {
+          "avg": 2587,
+          "median": 2800,
+          "n": 8
+        },
         "job::job": {
-          "avg": 3276,
+          "avg": 3286,
           "median": 3000,
-          "n": 73
+          "n": 74
         },
         "labor::job": {
-          "avg": 5924,
+          "avg": 6504,
           "median": 5000,
-          "n": 43
+          "n": 45
         },
         "marketing::service": {
           "avg": 180,
@@ -1907,9 +1917,9 @@
           "n": 11
         },
         "moving::job": {
-          "avg": 3237,
+          "avg": 3008,
           "median": 480,
-          "n": 13
+          "n": 14
         },
         "nanny::job": {
           "avg": 2077,
@@ -1922,33 +1932,28 @@
           "n": 9
         },
         "other::job": {
-          "avg": 5126,
-          "median": 5000,
-          "n": 9
-        },
-        "restaurant::job": {
-          "avg": 834,
-          "median": 85,
-          "n": 8
+          "avg": 4633,
+          "median": 2600,
+          "n": 10
         },
         "retail::job": {
-          "avg": 4587,
-          "median": 4400,
-          "n": 14
+          "avg": 4402,
+          "median": 4200,
+          "n": 13
         },
         "room::rent": {
-          "avg": 1029,
+          "avg": 1038,
           "median": 1000,
-          "n": 234
+          "n": 243
         },
         "sales::job": {
-          "avg": 24618,
+          "avg": 19585,
           "median": 1000,
-          "n": 9
+          "n": 12
         },
         "studio::rent": {
-          "avg": 1900,
-          "median": 1600,
+          "avg": 1924,
+          "median": 1640,
           "n": 21
         },
         "suv::sale": {
@@ -1957,56 +1962,56 @@
           "n": 9
         },
         "trucking::job": {
-          "avg": 3094,
+          "avg": 2961,
           "median": 950,
-          "n": 19
+          "n": 17
         },
         "warehouse::job": {
-          "avg": 4358,
+          "avg": 3738,
           "median": 2000,
           "n": 15
         }
       },
       "currency": "USD",
       "median": 2000,
-      "n_priced": 2088
+      "n_priced": 2145
     },
     "vn": {
       "categories": {
         "accessories::sale": {
-          "avg": 1216145,
-          "median": 235000,
-          "n": 32
+          "avg": 1247555,
+          "median": 200000,
+          "n": 30
         },
         "apartment::rent": {
-          "avg": 12379469,
+          "avg": 12422349,
           "median": 11500000,
-          "n": 114
+          "n": 119
         },
         "appliance::sale": {
-          "avg": 1285937,
-          "median": 600000,
-          "n": 59
+          "avg": 1330198,
+          "median": 550000,
+          "n": 52
         },
         "appliances::sale": {
-          "avg": 3948660,
-          "median": 650000,
-          "n": 89
+          "avg": 4002653,
+          "median": 600000,
+          "n": 87
         },
         "baby::sale": {
-          "avg": 513600,
-          "median": 400000,
-          "n": 25
+          "avg": 497391,
+          "median": 350000,
+          "n": 23
         },
         "beauty::sale": {
-          "avg": 1436842,
-          "median": 650000,
-          "n": 19
+          "avg": 1420000,
+          "median": 725000,
+          "n": 20
         },
         "beauty::service": {
-          "avg": 730363,
+          "avg": 746818,
           "median": 500000,
-          "n": 15
+          "n": 14
         },
         "bicycle::sale": {
           "avg": 7143421,
@@ -2014,39 +2019,44 @@
           "n": 38
         },
         "books::sale": {
-          "avg": 199281,
-          "median": 200000,
-          "n": 27
+          "avg": 192182,
+          "median": 190000,
+          "n": 28
         },
         "camera::sale": {
           "avg": 13668182,
           "median": 9500000,
           "n": 11
         },
+        "car::sale": {
+          "avg": 46825000,
+          "median": 38000000,
+          "n": 8
+        },
         "chef::job": {
-          "avg": 2610734,
+          "avg": 2521916,
           "median": 70000,
-          "n": 28
+          "n": 29
         },
         "clothes::sale": {
-          "avg": 334778,
+          "avg": 323470,
           "median": 150000,
-          "n": 68
+          "n": 71
         },
         "clothing::sale": {
-          "avg": 471944,
+          "avg": 469363,
           "median": 200000,
-          "n": 85
+          "n": 86
         },
         "commercial::rent": {
-          "avg": 38667056,
-          "median": 28000000,
-          "n": 9
+          "avg": 40000438,
+          "median": 27500000,
+          "n": 8
         },
         "condo::rent": {
-          "avg": 13145987,
+          "avg": 13169437,
           "median": 12000000,
-          "n": 3625
+          "n": 3712
         },
         "console::sale": {
           "avg": 11720000,
@@ -2054,9 +2064,9 @@
           "n": 10
         },
         "cosmetics::sale": {
-          "avg": 308736,
+          "avg": 290105,
           "median": 300000,
-          "n": 22
+          "n": 21
         },
         "dance::event": {
           "avg": 200000,
@@ -2074,24 +2084,24 @@
           "n": 8
         },
         "electronics::sale": {
-          "avg": 6368479,
-          "median": 2900000,
-          "n": 394
+          "avg": 6714369,
+          "median": 3000000,
+          "n": 403
         },
         "event::event": {
-          "avg": 343534,
+          "avg": 345978,
           "median": 200000,
-          "n": 99
+          "n": 97
         },
         "food::sale": {
-          "avg": 182401,
+          "avg": 183459,
           "median": 60000,
-          "n": 44
+          "n": 45
         },
         "furniture::sale": {
-          "avg": 946472,
+          "avg": 918270,
           "median": 600000,
-          "n": 112
+          "n": 107
         },
         "gadget::sale": {
           "avg": 5403846,
@@ -2099,8 +2109,8 @@
           "n": 13
         },
         "gadgets::sale": {
-          "avg": 5450004,
-          "median": 1900000,
+          "avg": 5575004,
+          "median": 2150000,
           "n": 8
         },
         "games::sale": {
@@ -2108,10 +2118,15 @@
           "median": 335000,
           "n": 10
         },
+        "gear::sale": {
+          "avg": 1325000,
+          "median": 1250000,
+          "n": 8
+        },
         "goods::sale": {
-          "avg": 429424,
-          "median": 200000,
-          "n": 203
+          "avg": 443010,
+          "median": 220000,
+          "n": 207
         },
         "health::sale": {
           "avg": 1179136,
@@ -2119,14 +2134,14 @@
           "n": 11
         },
         "helmet::sale": {
-          "avg": 609105,
-          "median": 500000,
-          "n": 11
+          "avg": 621439,
+          "median": 425000,
+          "n": 14
         },
         "home::sale": {
-          "avg": 266130,
+          "avg": 247242,
           "median": 150000,
-          "n": 40
+          "n": 38
         },
         "hookah::sale": {
           "avg": 2069333,
@@ -2134,9 +2149,9 @@
           "n": 15
         },
         "house::rent": {
-          "avg": 22743903,
+          "avg": 22889328,
           "median": 22000000,
-          "n": 246
+          "n": 253
         },
         "household::sale": {
           "avg": 241210,
@@ -2149,9 +2164,9 @@
           "n": 9
         },
         "job::job": {
-          "avg": 1551158,
+          "avg": 1636222,
           "median": 500000,
-          "n": 19
+          "n": 18
         },
         "kids::sale": {
           "avg": 321418,
@@ -2159,9 +2174,9 @@
           "n": 25
         },
         "kitchen::sale": {
-          "avg": 300041,
-          "median": 150000,
-          "n": 23
+          "avg": 268225,
+          "median": 135000,
+          "n": 22
         },
         "kitchenware::sale": {
           "avg": 390000,
@@ -2169,14 +2184,14 @@
           "n": 13
         },
         "laptop::sale": {
-          "avg": 12715216,
+          "avg": 12707766,
           "median": 10000000,
-          "n": 95
+          "n": 96
         },
         "luggage::sale": {
-          "avg": 527778,
-          "median": 600000,
-          "n": 18
+          "avg": 510000,
+          "median": 500000,
+          "n": 16
         },
         "masterclass::event": {
           "avg": 313000,
@@ -2184,14 +2199,14 @@
           "n": 10
         },
         "moto::sale": {
-          "avg": 44346154,
-          "median": 30500000,
-          "n": 39
+          "avg": 42462500,
+          "median": 31250000,
+          "n": 40
         },
         "motorcycle::sale": {
-          "avg": 126203704,
-          "median": 34000000,
-          "n": 27
+          "avg": 68884615,
+          "median": 33000000,
+          "n": 26
         },
         "music::sale": {
           "avg": 3979167,
@@ -2204,9 +2219,9 @@
           "n": 9
         },
         "pc::sale": {
-          "avg": 22623077,
-          "median": 15500000,
-          "n": 13
+          "avg": 23006667,
+          "median": 18000000,
+          "n": 15
         },
         "penthouse::rent": {
           "avg": 17944444,
@@ -2224,19 +2239,24 @@
           "n": 14
         },
         "phone::sale": {
-          "avg": 13122480,
-          "median": 11250000,
-          "n": 40
+          "avg": 13444716,
+          "median": 12250000,
+          "n": 38
         },
         "promoter::job": {
-          "avg": 77222,
+          "avg": 89500,
           "median": 50000,
-          "n": 9
+          "n": 10
+        },
+        "retail::job": {
+          "avg": 8578750,
+          "median": 11500000,
+          "n": 8
         },
         "room::rent": {
-          "avg": 7624138,
+          "avg": 7610714,
           "median": 6000000,
-          "n": 29
+          "n": 28
         },
         "sale::sale": {
           "avg": 3854175,
@@ -2244,14 +2264,14 @@
           "n": 12
         },
         "scooter::rent": {
-          "avg": 1225462,
+          "avg": 1232235,
           "median": 450000,
-          "n": 83
+          "n": 82
         },
         "scooter::sale": {
-          "avg": 14357465,
+          "avg": 14505092,
           "median": 10000000,
-          "n": 957
+          "n": 961
         },
         "service::service": {
           "avg": 646364,
@@ -2259,19 +2279,19 @@
           "n": 11
         },
         "shoes::sale": {
-          "avg": 853694,
-          "median": 500000,
-          "n": 58
+          "avg": 836520,
+          "median": 475000,
+          "n": 62
         },
         "smartphone::sale": {
-          "avg": 13892857,
+          "avg": 14056250,
           "median": 8100000,
-          "n": 14
+          "n": 16
         },
         "sport::sale": {
-          "avg": 1092473,
+          "avg": 1186411,
           "median": 500000,
-          "n": 45
+          "n": 47
         },
         "sport::service": {
           "avg": 762500,
@@ -2279,9 +2299,9 @@
           "n": 8
         },
         "studio::rent": {
-          "avg": 9087986,
+          "avg": 9104290,
           "median": 8600000,
-          "n": 283
+          "n": 303
         },
         "tools::sale": {
           "avg": 898750,
@@ -2289,19 +2309,19 @@
           "n": 8
         },
         "tour::event": {
-          "avg": 1185000,
+          "avg": 1186364,
           "median": 1200000,
-          "n": 10
+          "n": 11
         },
         "toys::sale": {
-          "avg": 363000,
-          "median": 190000,
-          "n": 10
+          "avg": 330009,
+          "median": 130000,
+          "n": 11
         },
         "villa::rent": {
-          "avg": 31640210,
-          "median": 30000000,
-          "n": 286
+          "avg": 31316580,
+          "median": 28750000,
+          "n": 288
         },
         "visa::service": {
           "avg": 1720000,
@@ -2309,19 +2329,19 @@
           "n": 10
         },
         "workshop::event": {
-          "avg": 291696,
-          "median": 300000,
-          "n": 12
+          "avg": 284642,
+          "median": 250000,
+          "n": 13
         }
       },
       "currency": "VND",
       "median": 9500000,
-      "n_priced": 8183
+      "n_priced": 8326
     }
   },
-  "generated_at": 1797018631,
+  "generated_at": 1797099646,
   "license": "https://creativecommons.org/licenses/by/4.0/",
   "name": "Telegram Live Market Prices Index",
   "source": "https://tgden.com/en/market/prices",
-  "total_priced": 40274
+  "total_priced": 40218
 }
