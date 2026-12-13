@@ -27,148 +27,148 @@ Expat and local communities buy, sell, and rent directly inside public Telegram 
 </table>
 
 <!-- prices:start -->
-**Updated 2026-12-12** · **40,218 priced listings** · **6 countries** · **459 categories**
+**Updated 2026-12-13** · **21,938 priced listings** · **6 countries** · **308 categories**
 
 ### Overview by country
 
 | Country | Currency | Priced listings | Top rental / sale median | Live explorer |
 |---|---|---:|---|---|
-| 🇦🇪 UAE / Dubai | `AED` | 4,146 | condo (sale): 2,300,000 AED | [tgden.com](https://tgden.com/en/market/prices?country=ae&utm_source=github&utm_medium=referral&utm_campaign=market-prices) |
-| 🇹🇭 Thailand | `THB` | 2,206 | condo (rent): 30,000 THB | [tgden.com](https://tgden.com/en/market/prices?country=th&utm_source=github&utm_medium=referral&utm_campaign=market-prices) |
-| 🇻🇳 Vietnam | `VND` | 8,326 | condo (rent): 12,000,000 VND | [tgden.com](https://tgden.com/en/market/prices?country=vn&utm_source=github&utm_medium=referral&utm_campaign=market-prices) |
-| 🇹🇷 Turkey | `TRY` | 1,468 | furniture (sale): 4,000 TRY | [tgden.com](https://tgden.com/en/market/prices?country=tr&utm_source=github&utm_medium=referral&utm_campaign=market-prices) |
-| 🇺🇸 USA | `USD` | 2,145 | car (sale): 19,000 USD | [tgden.com](https://tgden.com/en/market/prices?country=us&utm_source=github&utm_medium=referral&utm_campaign=market-prices) |
-| 🇷🇺 Russia | `RUB` | 21,927 | vape (sale): 1,500 RUB | [tgden.com](https://tgden.com/en/market/prices?country=ru&utm_source=github&utm_medium=referral&utm_campaign=market-prices) |
+| 🇦🇪 UAE / Dubai | `AED` | 2,457 | condo (sale): 2,400,000 AED | [tgden.com](https://tgden.com/en/market/prices?country=ae&utm_source=github&utm_medium=referral&utm_campaign=market-prices) |
+| 🇹🇭 Thailand | `THB` | 1,055 | condo (rent): 30,000 THB | [tgden.com](https://tgden.com/en/market/prices?country=th&utm_source=github&utm_medium=referral&utm_campaign=market-prices) |
+| 🇻🇳 Vietnam | `VND` | 4,616 | condo (rent): 12,000,000 VND | [tgden.com](https://tgden.com/en/market/prices?country=vn&utm_source=github&utm_medium=referral&utm_campaign=market-prices) |
+| 🇹🇷 Turkey | `TRY` | 866 | furniture (sale): 4,000 TRY | [tgden.com](https://tgden.com/en/market/prices?country=tr&utm_source=github&utm_medium=referral&utm_campaign=market-prices) |
+| 🇺🇸 USA | `USD` | 1,388 | car (sale): 19,000 USD | [tgden.com](https://tgden.com/en/market/prices?country=us&utm_source=github&utm_medium=referral&utm_campaign=market-prices) |
+| 🇷🇺 Russia | `RUB` | 11,556 | vape (sale): 1,500 RUB | [tgden.com](https://tgden.com/en/market/prices?country=ru&utm_source=github&utm_medium=referral&utm_campaign=market-prices) |
 
-<details><summary><b>🇦🇪 UAE / Dubai (AED)</b> — 4,146 priced listings</summary>
+<details><summary><b>🇦🇪 UAE / Dubai (AED)</b> — 2,457 priced listings</summary>
 
 | Category | Deal type | Median | Average | Listings |
 |---|---|---:|---:|---:|
-| condo | sale | 2,300,000 AED | 4,006,521 AED | 1,072 |
-| condo | rent | 15,000 AED | 113,452 AED | 524 |
-| apartment | sale | 2,300,000 AED | 3,854,179 AED | 292 |
-| villa | sale | 8,000,000 AED | 12,076,483 AED | 271 |
-| apartment | rent | 15,750 AED | 81,259 AED | 196 |
-| studio | rent | 6,899 AED | 18,905 AED | 179 |
-| furniture | sale | 450 AED | 994 AED | 160 |
-| car | sale | 55,000 AED | 454,114 AED | 145 |
-| room | rent | 4,000 AED | 3,701 AED | 101 |
-| townhouse | sale | 3,500,000 AED | 4,187,415 AED | 94 |
-| job | job | 6,000 AED | 9,528 AED | 43 |
-| clothing | sale | 250 AED | 524 AED | 37 |
-| electronics | sale | 1,050 AED | 1,469 AED | 34 |
-| appliances | sale | 375 AED | 573 AED | 30 |
-| beauty | job | 7,000 AED | 8,059 AED | 29 |
+| condo | sale | 2,400,000 AED | 4,175,268 AED | 703 |
+| condo | rent | 12,600 AED | 112,731 AED | 282 |
+| villa | sale | 7,750,000 AED | 11,764,270 AED | 203 |
+| apartment | sale | 2,200,000 AED | 4,038,779 AED | 150 |
+| apartment | rent | 16,000 AED | 98,979 AED | 109 |
+| studio | rent | 6,400 AED | 17,809 AED | 106 |
+| furniture | sale | 450 AED | 887 AED | 96 |
+| car | sale | 45,000 AED | 196,671 AED | 65 |
+| townhouse | sale | 3,400,000 AED | 4,381,588 AED | 63 |
+| room | rent | 4,000 AED | 3,673 AED | 46 |
+| clothing | sale | 450 AED | 630 AED | 27 |
+| job | job | 5,500 AED | 7,919 AED | 26 |
+| shoes | sale | 399 AED | 514 AED | 23 |
+| studio | sale | 717,500 AED | 1,026,136 AED | 22 |
+| electronics | sale | 850 AED | 1,518 AED | 19 |
 
 </details>
 
-<details><summary><b>🇹🇭 Thailand (THB)</b> — 2,206 priced listings</summary>
+<details><summary><b>🇹🇭 Thailand (THB)</b> — 1,055 priced listings</summary>
 
 | Category | Deal type | Median | Average | Listings |
 |---|---|---:|---:|---:|
-| condo | rent | 30,000 THB | 52,635 THB | 407 |
-| villa | rent | 70,000 THB | 157,890 THB | 234 |
-| electronics | sale | 4,500 THB | 9,182 THB | 118 |
-| condo | sale | 3,900,000 THB | 4,889,522 THB | 103 |
-| car | rent | 2,100 THB | 8,547 THB | 84 |
-| furniture | sale | 2,000 THB | 4,030 THB | 69 |
-| car | sale | 300,000 THB | 334,860 THB | 63 |
-| scooter | rent | 2,000 THB | 4,728 THB | 59 |
-| scooter | sale | 38,000 THB | 58,458 THB | 58 |
-| house | rent | 25,000 THB | 31,410 THB | 57 |
-| goods | sale | 400 THB | 1,007 THB | 52 |
-| event | event | 1,200 THB | 2,235 THB | 39 |
-| tour | service | 2,600 THB | 3,701 THB | 37 |
-| appliances | sale | 1,895 THB | 3,448 THB | 34 |
-| baby | sale | 1,000 THB | 1,785 THB | 33 |
+| condo | rent | 30,000 THB | 50,909 THB | 202 |
+| villa | rent | 90,000 THB | 152,568 THB | 115 |
+| condo | sale | 3,805,912 THB | 4,993,192 THB | 58 |
+| electronics | sale | 7,000 THB | 11,036 THB | 54 |
+| car | rent | 2,600 THB | 9,378 THB | 43 |
+| scooter | rent | 2,500 THB | 3,999 THB | 37 |
+| car | sale | 305,000 THB | 324,988 THB | 32 |
+| furniture | sale | 2,000 THB | 2,388 THB | 28 |
+| goods | sale | 300 THB | 1,246 THB | 28 |
+| house | rent | 27,500 THB | 35,431 THB | 26 |
+| scooter | sale | 37,000 THB | 57,306 THB | 26 |
+| event | event | 1,000 THB | 1,856 THB | 16 |
+| books | sale | 200 THB | 343 THB | 15 |
+| food | sale | 700 THB | 708 THB | 15 |
+| visa | service | 5,000 THB | 11,907 THB | 15 |
 
 </details>
 
-<details><summary><b>🇻🇳 Vietnam (VND)</b> — 8,326 priced listings</summary>
+<details><summary><b>🇻🇳 Vietnam (VND)</b> — 4,616 priced listings</summary>
 
 | Category | Deal type | Median | Average | Listings |
 |---|---|---:|---:|---:|
-| condo | rent | 12,000,000 VND | 13,169,437 VND | 3,712 |
-| scooter | sale | 10,000,000 VND | 14,505,092 VND | 961 |
-| electronics | sale | 3,000,000 VND | 6,714,369 VND | 403 |
-| studio | rent | 8,600,000 VND | 9,104,290 VND | 303 |
-| villa | rent | 28,750,000 VND | 31,316,580 VND | 288 |
-| house | rent | 22,000,000 VND | 22,889,328 VND | 253 |
-| goods | sale | 220,000 VND | 443,010 VND | 207 |
-| apartment | rent | 11,500,000 VND | 12,422,349 VND | 119 |
-| furniture | sale | 600,000 VND | 918,270 VND | 107 |
-| event | event | 200,000 VND | 345,978 VND | 97 |
-| laptop | sale | 10,000,000 VND | 12,707,766 VND | 96 |
-| appliances | sale | 600,000 VND | 4,002,653 VND | 87 |
-| clothing | sale | 200,000 VND | 469,363 VND | 86 |
-| scooter | rent | 450,000 VND | 1,232,235 VND | 82 |
-| clothes | sale | 150,000 VND | 323,470 VND | 71 |
+| condo | rent | 12,000,000 VND | 13,132,775 VND | 2,065 |
+| scooter | sale | 10,000,000 VND | 15,265,385 VND | 570 |
+| electronics | sale | 3,700,000 VND | 8,455,702 VND | 217 |
+| villa | rent | 28,000,000 VND | 32,623,271 VND | 188 |
+| studio | rent | 8,500,000 VND | 9,122,115 VND | 156 |
+| house | rent | 22,000,000 VND | 23,212,599 VND | 127 |
+| goods | sale | 235,000 VND | 428,598 VND | 110 |
+| clothing | sale | 250,000 VND | 509,185 VND | 58 |
+| furniture | sale | 500,000 VND | 750,115 VND | 53 |
+| laptop | sale | 10,500,000 VND | 14,885,098 VND | 51 |
+| appliances | sale | 600,000 VND | 977,402 VND | 46 |
+| clothes | sale | 200,000 VND | 393,014 VND | 45 |
+| event | event | 200,000 VND | 384,456 VND | 45 |
+| scooter | rent | 245,000 VND | 924,772 VND | 44 |
+| apartment | rent | 10,000,000 VND | 11,646,429 VND | 42 |
 
 </details>
 
-<details><summary><b>🇹🇷 Turkey (TRY)</b> — 1,468 priced listings</summary>
+<details><summary><b>🇹🇷 Turkey (TRY)</b> — 866 priced listings</summary>
 
 | Category | Deal type | Median | Average | Listings |
 |---|---|---:|---:|---:|
-| furniture | sale | 4,000 TRY | 6,066 TRY | 170 |
-| condo | rent | 35,000 TRY | 37,738 TRY | 148 |
-| electronics | sale | 6,000 TRY | 13,850 TRY | 107 |
-| clothing | sale | 1,950 TRY | 42,432 TRY | 87 |
-| appliances | sale | 4,000 TRY | 7,508 TRY | 61 |
-| shoes | sale | 1,250 TRY | 1,560 TRY | 50 |
-| baby | sale | 1,550 TRY | 28,272 TRY | 48 |
-| goods | sale | 900 TRY | 2,362 TRY | 46 |
-| appliance | sale | 5,500 TRY | 7,281 TRY | 44 |
-| scooter | sale | 10,000 TRY | 33,639 TRY | 33 |
-| condo | sale | 4,525,000 TRY | 6,817,500 TRY | 32 |
-| room | rent | 15,000 TRY | 15,633 TRY | 30 |
-| kids | sale | 1,000 TRY | 1,874 TRY | 27 |
-| books | sale | 450 TRY | 767 TRY | 23 |
-| clothes | sale | 1,000 TRY | 1,134 TRY | 21 |
+| furniture | sale | 4,000 TRY | 5,748 TRY | 111 |
+| condo | rent | 35,000 TRY | 36,152 TRY | 93 |
+| electronics | sale | 4,200 TRY | 11,767 TRY | 59 |
+| clothing | sale | 1,000 TRY | 16,344 TRY | 51 |
+| appliances | sale | 3,900 TRY | 7,016 TRY | 31 |
+| shoes | sale | 1,175 TRY | 1,418 TRY | 30 |
+| appliance | sale | 6,500 TRY | 8,580 TRY | 27 |
+| goods | sale | 1,500 TRY | 3,117 TRY | 27 |
+| baby | sale | 1,700 TRY | 52,056 TRY | 25 |
+| scooter | sale | 9,000 TRY | 23,666 TRY | 19 |
+| kids | sale | 900 TRY | 1,700 TRY | 18 |
+| room | rent | 15,000 TRY | 14,182 TRY | 17 |
+| food | sale | 550 TRY | 565 TRY | 15 |
+| toys | sale | 500 TRY | 587 TRY | 15 |
+| clothes | sale | 750 TRY | 1,069 TRY | 14 |
 
 </details>
 
-<details><summary><b>🇺🇸 USA (USD)</b> — 2,145 priced listings</summary>
+<details><summary><b>🇺🇸 USA (USD)</b> — 1,388 priced listings</summary>
 
 | Category | Deal type | Median | Average | Listings |
 |---|---|---:|---:|---:|
-| car | sale | 19,000 USD | 24,037 USD | 523 |
-| room | rent | 1,000 USD | 1,038 USD | 243 |
-| condo | rent | 2,000 USD | 2,121 USD | 231 |
-| auto | sale | 21,900 USD | 26,642 USD | 89 |
-| driver | job | 950 USD | 11,984 USD | 83 |
-| job | job | 3,000 USD | 3,286 USD | 74 |
-| apartment | rent | 2,000 USD | 2,157 USD | 54 |
-| car | rent | 870 USD | 1,196 USD | 54 |
-| labor | job | 5,000 USD | 6,504 USD | 45 |
-| construction | job | 275 USD | 17,964 USD | 28 |
-| furniture | sale | 100 USD | 186 USD | 23 |
-| cleaning | job | 40 USD | 1,439 USD | 21 |
-| studio | rent | 1,640 USD | 1,924 USD | 21 |
-| beauty | service | 50 USD | 82 USD | 20 |
-| trucking | job | 950 USD | 2,961 USD | 17 |
+| car | sale | 19,000 USD | 24,718 USD | 387 |
+| condo | rent | 2,000 USD | 2,140 USD | 133 |
+| room | rent | 1,000 USD | 1,043 USD | 130 |
+| auto | sale | 22,450 USD | 28,631 USD | 74 |
+| driver | job | 950 USD | 7,532 USD | 71 |
+| job | job | 3,450 USD | 3,734 USD | 42 |
+| apartment | rent | 2,000 USD | 2,034 USD | 36 |
+| car | rent | 785 USD | 1,323 USD | 30 |
+| labor | job | 6,000 USD | 7,325 USD | 21 |
+| studio | rent | 1,700 USD | 2,027 USD | 17 |
+| beauty | service | 40 USD | 60 USD | 15 |
+| clothing | sale | 54 USD | 110 USD | 12 |
+| trucking | job | 925 USD | 2,078 USD | 12 |
+| construction | job | 35 USD | 2,002 USD | 10 |
+| cleaning | job | 150 USD | 2,409 USD | 9 |
 
 </details>
 
-<details><summary><b>🇷🇺 Russia (RUB)</b> — 21,927 priced listings</summary>
+<details><summary><b>🇷🇺 Russia (RUB)</b> — 11,556 priced listings</summary>
 
 | Category | Deal type | Median | Average | Listings |
 |---|---|---:|---:|---:|
-| job | job | 5,500 RUB | 32,533 RUB | 2,391 |
-| labor | job | 5,000 RUB | 7,267 RUB | 1,802 |
-| vape | sale | 1,500 RUB | 1,599 RUB | 992 |
-| car | sale | 287,000 RUB | 747,926 RUB | 767 |
-| construction | job | 5,500 RUB | 1,443,212 RUB | 697 |
-| cleaning | job | 5,200 RUB | 9,973 RUB | 671 |
-| condo | rent | 30,000 RUB | 565,162 RUB | 523 |
-| warehouse | job | 5,100 RUB | 18,402 RUB | 517 |
-| service | service | 5,000 RUB | 10,584 RUB | 514 |
-| retail | job | 6,000 RUB | 19,865 RUB | 496 |
-| driver | job | 9,200 RUB | 52,309 RUB | 462 |
-| condo | sale | 6,375,000 RUB | 12,061,641 RUB | 456 |
-| delivery | job | 6,000 RUB | 25,213 RUB | 386 |
-| clothing | sale | 2,000 RUB | 4,541 RUB | 357 |
-| cleaning | service | 5,000 RUB | 5,888 RUB | 346 |
+| job | job | 5,500 RUB | 21,493 RUB | 1,438 |
+| labor | job | 5,300 RUB | 6,284 RUB | 901 |
+| vape | sale | 1,500 RUB | 1,577 RUB | 544 |
+| car | sale | 280,000 RUB | 710,996 RUB | 386 |
+| retail | job | 6,000 RUB | 17,456 RUB | 373 |
+| service | service | 5,000 RUB | 12,611 RUB | 371 |
+| cleaning | job | 5,500 RUB | 10,517 RUB | 299 |
+| construction | job | 5,500 RUB | 93,757 RUB | 286 |
+| warehouse | job | 6,000 RUB | 20,562 RUB | 285 |
+| condo | rent | 30,000 RUB | 278,608 RUB | 279 |
+| driver | job | 8,600 RUB | 47,149 RUB | 277 |
+| condo | sale | 6,150,000 RUB | 7,911,888 RUB | 259 |
+| delivery | job | 7,000 RUB | 25,626 RUB | 200 |
+| repair | service | 4,500 RUB | 4,988 RUB | 198 |
+| chef | job | 5,500 RUB | 44,791 RUB | 192 |
 
 </details>
 <!-- prices:end -->
