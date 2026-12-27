@@ -4,50 +4,50 @@
     "ae": {
       "categories": {
         "car::sale": {
-          "avg": 120988,
+          "avg": 119527,
           "median": 86500,
-          "n": 102
+          "n": 100
         },
         "condo::sale": {
-          "avg": 3941111,
+          "avg": 3986687,
           "median": 2300000,
-          "n": 917
+          "n": 941
         },
         "townhouse::sale": {
-          "avg": 4083848,
+          "avg": 4139258,
           "median": 3350000,
-          "n": 33
+          "n": 31
         },
         "villa::sale": {
-          "avg": 12179977,
-          "median": 9020000,
-          "n": 232
+          "avg": 12102476,
+          "median": 8875000,
+          "n": 228
         }
       },
       "currency": "AED",
-      "n_priced": 1284
+      "n_priced": 1300
     },
     "ru": {
       "categories": {
         "car::sale": {
-          "avg": 2707163,
-          "median": 300000,
-          "n": 540
+          "avg": 2678044,
+          "median": 290000,
+          "n": 546
         },
         "condo::rent": {
-          "avg": 438074,
+          "avg": 408123,
           "median": 27000,
-          "n": 346
+          "n": 373
         },
         "condo::sale": {
-          "avg": 9979395,
-          "median": 5900000,
-          "n": 239
+          "avg": 10073064,
+          "median": 5999000,
+          "n": 235
         },
         "house::sale": {
-          "avg": 18052581,
-          "median": 9400000,
-          "n": 62
+          "avg": 16191562,
+          "median": 9150000,
+          "n": 64
         },
         "laptop::sale": {
           "avg": 29329,
@@ -55,59 +55,59 @@
           "n": 31
         },
         "phone::sale": {
-          "avg": 34514,
-          "median": 31945,
-          "n": 84
+          "avg": 35358,
+          "median": 32900,
+          "n": 87
         },
         "scooter::sale": {
-          "avg": 96036,
-          "median": 14750,
-          "n": 40
+          "avg": 82051,
+          "median": 10000,
+          "n": 45
         }
       },
       "currency": "RUB",
-      "n_priced": 1342
+      "n_priced": 1381
     },
     "th": {
       "categories": {
         "car::sale": {
-          "avg": 316042,
-          "median": 245000,
-          "n": 48
+          "avg": 308500,
+          "median": 235000,
+          "n": 52
         },
         "condo::rent": {
-          "avg": 137569,
+          "avg": 136044,
           "median": 30000,
-          "n": 264
+          "n": 273
         },
         "condo::sale": {
-          "avg": 5244040,
+          "avg": 5261965,
           "median": 4000000,
-          "n": 160
+          "n": 156
         },
         "house::rent": {
-          "avg": 31716,
+          "avg": 30749,
           "median": 25000,
-          "n": 59
+          "n": 61
         },
         "scooter::sale": {
-          "avg": 87235,
+          "avg": 81685,
           "median": 45000,
-          "n": 41
+          "n": 44
         },
         "villa::rent": {
-          "avg": 149592,
-          "median": 75000,
-          "n": 147
+          "avg": 150281,
+          "median": 90000,
+          "n": 160
         }
       },
       "currency": "THB",
-      "n_priced": 719
+      "n_priced": 746
     },
     "tr": {
       "categories": {
         "condo::rent": {
-          "avg": 88315,
+          "avg": 89889,
           "median": 35000,
           "n": 108
         }
@@ -118,69 +118,74 @@
     "us": {
       "categories": {
         "car::sale": {
-          "avg": 25850,
-          "median": 19950,
-          "n": 367
+          "avg": 26063,
+          "median": 20000,
+          "n": 353
         },
         "condo::rent": {
-          "avg": 5244,
-          "median": 1980,
-          "n": 177
+          "avg": 5190,
+          "median": 1936,
+          "n": 179
         },
         "room::rent": {
-          "avg": 998,
+          "avg": 974,
           "median": 1000,
-          "n": 153
+          "n": 148
         }
       },
       "currency": "USD",
-      "n_priced": 697
+      "n_priced": 680
     },
     "vn": {
       "categories": {
+        "bicycle::sale": {
+          "avg": 3854706,
+          "median": 2350000,
+          "n": 32
+        },
         "condo::rent": {
-          "avg": 13590686,
+          "avg": 13611727,
           "median": 12500000,
-          "n": 2973
+          "n": 2994
         },
         "house::rent": {
-          "avg": 23710257,
+          "avg": 23533163,
           "median": 22000000,
-          "n": 195
+          "n": 196
         },
         "laptop::sale": {
-          "avg": 11193207,
-          "median": 8000000,
+          "avg": 9269951,
+          "median": 7200000,
           "n": 43
         },
         "phone::sale": {
-          "avg": 12916667,
-          "median": 14000000,
-          "n": 36
+          "avg": 14333333,
+          "median": 14900000,
+          "n": 39
         },
         "scooter::sale": {
-          "avg": 15551864,
+          "avg": 15502622,
           "median": 10000000,
-          "n": 616
+          "n": 632
         },
         "studio::rent": {
-          "avg": 9285000,
+          "avg": 9313317,
           "median": 9000000,
-          "n": 210
+          "n": 199
         },
         "villa::rent": {
-          "avg": 28762463,
+          "avg": 29283587,
           "median": 27000000,
-          "n": 331
+          "n": 329
         }
       },
       "currency": "VND",
-      "n_priced": 4404
+      "n_priced": 4464
     }
   },
-  "generated_at": 1798280919,
+  "generated_at": 1798364520,
   "license": "https://creativecommons.org/licenses/by/4.0/",
   "name": "Telegram Live Market Prices Index",
   "source": "https://tgden.com/en/market/prices",
-  "total_priced": 8554
+  "total_priced": 8679
 }
