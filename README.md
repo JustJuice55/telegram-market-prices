@@ -27,87 +27,87 @@ Expat and local communities buy, sell, and rent directly inside public Telegram 
 </table>
 
 <!-- prices:start -->
-**Updated 2026-12-28** · **8,849 priced listings** · **6 countries** · **29 categories**
+**Updated 2026-12-29** · **8,684 priced listings** · **6 countries** · **29 categories**
 
 ### Overview by country
 
 | Country | Currency | Priced listings | Top rental / sale median | Live explorer |
 |---|---|---:|---|---|
 | 🇦🇪 UAE / Dubai | `AED` | 1,408 | condo (sale): 2,300,000 AED | [tgden.com](https://tgden.com/en/market/prices?country=ae&utm_source=github&utm_medium=referral&utm_campaign=market-prices) |
-| 🇹🇭 Thailand | `THB` | 737 | condo (rent): 30,000 THB | [tgden.com](https://tgden.com/en/market/prices?country=th&utm_source=github&utm_medium=referral&utm_campaign=market-prices) |
-| 🇻🇳 Vietnam | `VND` | 4,491 | condo (rent): 13,000,000 VND | [tgden.com](https://tgden.com/en/market/prices?country=vn&utm_source=github&utm_medium=referral&utm_campaign=market-prices) |
-| 🇹🇷 Turkey | `TRY` | 108 | condo (rent): 35,000 TRY | [tgden.com](https://tgden.com/en/market/prices?country=tr&utm_source=github&utm_medium=referral&utm_campaign=market-prices) |
-| 🇺🇸 USA | `USD` | 677 | car (sale): 20,200 USD | [tgden.com](https://tgden.com/en/market/prices?country=us&utm_source=github&utm_medium=referral&utm_campaign=market-prices) |
-| 🇷🇺 Russia | `RUB` | 1,428 | car (sale): 270,000 RUB | [tgden.com](https://tgden.com/en/market/prices?country=ru&utm_source=github&utm_medium=referral&utm_campaign=market-prices) |
+| 🇹🇭 Thailand | `THB` | 730 | condo (rent): 30,000 THB | [tgden.com](https://tgden.com/en/market/prices?country=th&utm_source=github&utm_medium=referral&utm_campaign=market-prices) |
+| 🇻🇳 Vietnam | `VND` | 4,394 | condo (rent): 13,000,000 VND | [tgden.com](https://tgden.com/en/market/prices?country=vn&utm_source=github&utm_medium=referral&utm_campaign=market-prices) |
+| 🇹🇷 Turkey | `TRY` | 116 | condo (rent): 35,000 TRY | [tgden.com](https://tgden.com/en/market/prices?country=tr&utm_source=github&utm_medium=referral&utm_campaign=market-prices) |
+| 🇺🇸 USA | `USD` | 650 | car (sale): 20,000 USD | [tgden.com](https://tgden.com/en/market/prices?country=us&utm_source=github&utm_medium=referral&utm_campaign=market-prices) |
+| 🇷🇺 Russia | `RUB` | 1,386 | car (sale): 270,000 RUB | [tgden.com](https://tgden.com/en/market/prices?country=ru&utm_source=github&utm_medium=referral&utm_campaign=market-prices) |
 
 <details><summary><b>🇦🇪 UAE / Dubai (AED)</b> — 1,408 priced listings</summary>
 
 | Category | Deal type | Median | Average | Listings |
 |---|---|---:|---:|---:|
-| condo | sale | 2,300,000 AED | 3,859,084 AED | 1,019 |
-| villa | sale | 8,200,000 AED | 12,241,636 AED | 257 |
-| car | sale | 68,000 AED | 103,284 AED | 101 |
-| townhouse | sale | 3,350,000 AED | 4,078,935 AED | 31 |
+| condo | sale | 2,300,000 AED | 3,837,743 AED | 1,026 |
+| villa | sale | 8,300,000 AED | 12,232,413 AED | 253 |
+| car | sale | 63,000 AED | 102,656 AED | 99 |
+| townhouse | sale | 3,350,000 AED | 4,104,900 AED | 30 |
 
 </details>
 
-<details><summary><b>🇹🇭 Thailand (THB)</b> — 737 priced listings</summary>
+<details><summary><b>🇹🇭 Thailand (THB)</b> — 730 priced listings</summary>
 
 | Category | Deal type | Median | Average | Listings |
 |---|---|---:|---:|---:|
-| condo | rent | 30,000 THB | 137,708 THB | 270 |
-| condo | sale | 4,053,375 THB | 7,480,532 THB | 160 |
-| villa | rent | 78,500 THB | 144,860 THB | 160 |
-| house | rent | 25,000 THB | 31,051 THB | 58 |
-| car | sale | 227,500 THB | 300,120 THB | 50 |
-| scooter | sale | 45,000 THB | 79,915 THB | 39 |
+| condo | rent | 30,000 THB | 139,655 THB | 266 |
+| condo | sale | 4,245,000 THB | 8,900,526 THB | 164 |
+| villa | rent | 77,000 THB | 136,404 THB | 153 |
+| house | rent | 25,000 THB | 31,344 THB | 57 |
+| car | sale | 225,000 THB | 288,490 THB | 51 |
+| scooter | sale | 45,000 THB | 93,223 THB | 39 |
 
 </details>
 
-<details><summary><b>🇻🇳 Vietnam (VND)</b> — 4,491 priced listings</summary>
+<details><summary><b>🇻🇳 Vietnam (VND)</b> — 4,394 priced listings</summary>
 
 | Category | Deal type | Median | Average | Listings |
 |---|---|---:|---:|---:|
-| condo | rent | 13,000,000 VND | 13,761,510 VND | 3,007 |
-| scooter | sale | 10,000,000 VND | 15,299,786 VND | 648 |
-| villa | rent | 27,500,000 VND | 30,258,187 VND | 342 |
-| house | rent | 23,000,000 VND | 23,907,960 VND | 201 |
-| studio | rent | 8,700,000 VND | 9,161,364 VND | 176 |
-| laptop | sale | 7,500,000 VND | 9,700,000 VND | 43 |
-| phone | sale | 14,900,000 VND | 15,341,463 VND | 41 |
-| bicycle | sale | 2,000,000 VND | 3,740,927 VND | 33 |
+| condo | rent | 13,000,000 VND | 13,815,987 VND | 2,928 |
+| scooter | sale | 10,000,000 VND | 15,393,424 VND | 639 |
+| villa | rent | 27,500,000 VND | 30,584,227 VND | 336 |
+| house | rent | 23,000,000 VND | 25,059,896 VND | 192 |
+| studio | rent | 8,900,000 VND | 9,182,682 VND | 179 |
+| laptop | sale | 8,000,000 VND | 10,571,429 VND | 49 |
+| phone | sale | 15,000,000 VND | 16,150,000 VND | 38 |
+| bicycle | sale | 2,000,000 VND | 2,907,594 VND | 33 |
 
 </details>
 
-<details><summary><b>🇹🇷 Turkey (TRY)</b> — 108 priced listings</summary>
+<details><summary><b>🇹🇷 Turkey (TRY)</b> — 116 priced listings</summary>
 
 | Category | Deal type | Median | Average | Listings |
 |---|---|---:|---:|---:|
-| condo | rent | 35,000 TRY | 90,681 TRY | 108 |
+| condo | rent | 35,000 TRY | 88,211 TRY | 116 |
 
 </details>
 
-<details><summary><b>🇺🇸 USA (USD)</b> — 677 priced listings</summary>
+<details><summary><b>🇺🇸 USA (USD)</b> — 650 priced listings</summary>
 
 | Category | Deal type | Median | Average | Listings |
 |---|---|---:|---:|---:|
-| car | sale | 20,200 USD | 26,226 USD | 364 |
-| condo | rent | 1,900 USD | 5,188 USD | 178 |
-| room | rent | 1,000 USD | 970 USD | 135 |
+| car | sale | 20,000 USD | 25,897 USD | 343 |
+| condo | rent | 1,900 USD | 5,331 USD | 168 |
+| room | rent | 1,000 USD | 985 USD | 139 |
 
 </details>
 
-<details><summary><b>🇷🇺 Russia (RUB)</b> — 1,428 priced listings</summary>
+<details><summary><b>🇷🇺 Russia (RUB)</b> — 1,386 priced listings</summary>
 
 | Category | Deal type | Median | Average | Listings |
 |---|---|---:|---:|---:|
-| car | sale | 270,000 RUB | 2,630,974 RUB | 554 |
-| condo | rent | 27,000 RUB | 656,015 RUB | 383 |
-| condo | sale | 6,000,000 RUB | 11,878,468 RUB | 246 |
-| phone | sale | 34,250 RUB | 36,947 RUB | 104 |
-| house | sale | 9,150,000 RUB | 15,392,258 RUB | 62 |
-| scooter | sale | 5,500 RUB | 73,224 RUB | 47 |
-| laptop | sale | 26,000 RUB | 51,100 RUB | 32 |
+| car | sale | 270,000 RUB | 2,735,853 RUB | 532 |
+| condo | rent | 28,000 RUB | 652,753 RUB | 385 |
+| condo | sale | 6,250,000 RUB | 12,331,830 RUB | 231 |
+| phone | sale | 34,000 RUB | 37,363 RUB | 98 |
+| house | sale | 9,300,000 RUB | 16,428,197 RUB | 61 |
+| scooter | sale | 8,000 RUB | 73,373 RUB | 48 |
+| laptop | sale | 25,000 RUB | 51,332 RUB | 31 |
 
 </details>
 <!-- prices:end -->
